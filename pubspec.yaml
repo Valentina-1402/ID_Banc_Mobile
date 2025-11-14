@@ -1,0 +1,123 @@
+name: id_banc_mobile
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.1+37
+
+
+environment:
+  sdk: '>=3.2.4 <4.0.0'
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flutter_dotenv:
+  bloc:
+  flutter_bloc:
+  cupertino_icons: ^1.0.2
+  equatable:
+  shared_preferences:
+  logger:
+  get_it:
+  flutter_svg:
+  intl:
+  collection:
+  dio: ^5.5.0+1
+  crypto: ^3.0.3
+  geolocator:
+  geocoding:
+  # location:
+  shimmer:
+  permission_handler: ^11.0.1
+  google_fonts:
+  carousel_slider:
+  timelines:
+  flutter_contacts:
+  cached_network_image:
+  package_info_plus:
+  local_auth:
+  encrypt:
+  uni_links: ^0.5.1
+  animated_text_kit:
+  flutter_slidable:
+  another_flushbar:
+  http_parser: ^4.0.0
+  url_launcher:
+  pretty_dio_logger:
+  jiffy:
+  image_picker:
+  pinput: ^4.0.0
+  image:
+  image_cropper: ^5.0.1
+  flutter_keyboard_visibility:
+  growthbook_sdk_flutter: ^3.9.4
+  infinite_widgets:
+  pdf:
+  share_plus:
+  loading_animation_widget: ^1.2.1
+  flutter_barcode_scanner: ^2.0.0
+  path_provider:
+  file_picker:
+  camera:
+  flutter_pdfview:
+  qr_code_scanner: ^1.0.1
+  event_bus:
+  flutter_vibrate:
+  device_info_plus:
+  pin_code_fields: ^7.0.0
+  loader_overlay:
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons:
+  flutter_lints:
+
+flutter_launcher_icons:
+  image_path: "assets/icons/id_banc_blue.png"
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/svg/
+    - assets/images/
+    - .env.staging
+    - .env.production
+    - shorebird.yaml
+
+  fonts:
+    - family: Rethink Sans
+      fonts:
+        - asset: fonts/RethinkSans-Bold.ttf
+          weight: 900
+        - asset: fonts/RethinkSans-BoldItalic.ttf
+          weight: 800
+        - asset: fonts/RethinkSans-ExtraBold.ttf
+          weight: 700
+        - asset: fonts/RethinkSans-ExtraBoldItalic.ttf
+          weight: 600
+        - asset: fonts/RethinkSans-Italic.ttf
+          weight: 500
+        - asset: fonts/RethinkSans-Medium.ttf
+          weight: 400
+        - asset: fonts/RethinkSans-MediumItalic.ttf
+          weight: 300
+        - asset: fonts/RethinkSans-Regular.ttf
+          weight: 200
+        - asset: fonts/RethinkSans-SemiBold.ttf
+          weight: 100
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Black.ttf
+          weight: 700
+    - family: Roboto
+      fonts:
+        - asset: fonts/Geist-Black.otf
+          weight: 700

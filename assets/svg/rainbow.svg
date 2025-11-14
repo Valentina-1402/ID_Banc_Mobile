@@ -1,0 +1,35 @@
+<svg width="89" height="226" viewBox="0 0 89 226" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1300_3835)">
+<mask id="mask0_1300_3835" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="-7" width="89" height="635">
+<rect x="0.0820312" y="627.133" width="633.88" height="88.7558" rx="9.25372" transform="rotate(-90 0.0820312 627.133)" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_1300_3835)">
+<path d="M-21.461 -181.885L1.12404 800.148" stroke="#FCC232" stroke-width="3.47015"/>
+<path d="M-15.8682 -181.885L6.71682 800.148" stroke="white" stroke-width="3.47015"/>
+<path d="M-10.2784 -181.885L12.3067 800.148" stroke="#FCC232" stroke-width="3.47015"/>
+<path d="M-4.68851 -181.881L17.8965 800.152" stroke="#FFDF6B" stroke-width="3.47015"/>
+<path d="M0.901335 -181.881L23.4863 800.152" stroke="#FFC46B" stroke-width="3.47015"/>
+<path d="M6.49118 -181.885L29.0762 800.148" stroke="#FF986B" stroke-width="3.47015"/>
+<path d="M12.0859 -181.885L34.6709 800.148" stroke="#FF746B" stroke-width="3.47015"/>
+<path d="M17.6709 -181.885L40.2559 800.148" stroke="#FF6B74" stroke-width="3.47015"/>
+<path d="M23.2627 -181.885L45.8477 800.148" stroke="#FF6BB2" stroke-width="3.47015"/>
+<path d="M28.8545 -181.881L51.4395 800.152" stroke="#EC70FF" stroke-width="3.47015"/>
+<path d="M34.4443 -181.881L57.0293 800.152" stroke="#E16BFF" stroke-width="3.47015"/>
+<path d="M40.0361 -181.885L62.6211 800.148" stroke="#AC6BFF" stroke-width="3.47015"/>
+<path d="M45.625 -181.885L68.21 800.148" stroke="#916BFF" stroke-width="3.47015"/>
+<path d="M51.2138 -181.885L73.7988 800.148" stroke="#6E6BFF" stroke-width="3.47015"/>
+<path d="M56.8076 -181.885L79.3926 800.148" stroke="#2463D6" stroke-width="3.47015"/>
+<path d="M62.3955 -181.885L84.9805 800.148" stroke="#4B84EB" stroke-width="3.47015"/>
+<path d="M67.9853 -181.885L90.5703 800.148" stroke="#6BB8FF" stroke-width="3.47015"/>
+<path d="M73.5771 -181.885L96.1621 800.148" stroke="#6BCAFF" stroke-width="3.47015"/>
+<path d="M79.164 -181.885L101.749 800.148" stroke="#6BF6FF" stroke-width="3.47015"/>
+<path d="M84.7597 -181.885L107.345 800.148" stroke="#43BA7F" stroke-width="3.47015"/>
+<path d="M90.3486 -181.889L112.934 800.145" stroke="#FCC232" stroke-width="3.47015"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_1300_3835">
+<rect width="88.9068" height="225.08" fill="white" transform="translate(0.0810547)"/>
+</clipPath>
+</defs>
+</svg>
